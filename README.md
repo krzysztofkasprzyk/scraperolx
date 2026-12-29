@@ -1,6 +1,12 @@
-# OLX Electro Hunter · Project index
+# OLX Electro Hunter · Source Index
 
 A Java project for reviewing listings of damaged or untested electronics. The application reads listing details, analyzes the seller’s description and looks for comparable working devices.
+
+**Technology stack** · Java, Maven, HTML, JSON-LD, OpenAI Responses API, Telegram
+
+## How it works
+
+The archived application reads an electronics listing, extracts the seller’s description and uses it to suggest possible faults and a search for comparable devices. These suggestions are estimates that require a buyer’s judgment.
 
 ## Find the source
 
